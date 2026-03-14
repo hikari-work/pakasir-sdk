@@ -1,0 +1,32 @@
+{
+  "properties": [
+    {
+      "name": "pakasir.api-key",
+      "type": "java.lang.String",
+      "description": "Your Pakasir API key (obtained from project detail page)."
+    },
+    {
+      "name": "pakasir.project",
+      "type": "java.lang.String",
+      "description": "Your Pakasir project slug."
+    },
+    {
+      "name": "pakasir.base-url",
+      "type": "java.lang.String",
+      "description": "Pakasir API base URL.",
+      "defaultValue": "https://app.pakasir.com/api"
+    },
+    {
+      "name": "pakasir.webhook-path",
+      "type": "java.lang.String",
+      "description": "HTTP path where Pakasir will POST webhook events.",
+      "defaultValue": "/pakasir/webhook"
+    },
+    {
+      "name": "pakasir.sandbox",
+      "type": "java.lang.Boolean",
+      "description": "Enable sandbox mode for payment simulation.",
+      "defaultValue": false
+    }
+  ]
+}
